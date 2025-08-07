@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_07f5b759319d861c58964ab944701867 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_07f5b759319d861c58964ab944701867" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_07f5b759319d861c58964ab944701867 = L.map(
+                "map_07f5b759319d861c58964ab944701867",
+                {
+                    center: [-7.5, 112.5],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 8,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_02a69c5f0007cb96501cc4cccd6e6f51 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri Satellite",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_02a69c5f0007cb96501cc4cccd6e6f51.addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+            var circle_297df956d23533c442ac0fd3a0212376 = L.circle(
+                [-8.2, 111.1],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_ff33d06fc4dbc03b5bb1b56adbae3bcd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_40dd2714b6717bc0dfaa4e052e9d127d = $(`<div id="html_40dd2714b6717bc0dfaa4e052e9d127d" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN PACITAN</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 0</li><li>Hotel: 2</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 0</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_ff33d06fc4dbc03b5bb1b56adbae3bcd.setContent(html_40dd2714b6717bc0dfaa4e052e9d127d);
+            
+        
+
+        circle_297df956d23533c442ac0fd3a0212376.bindPopup(popup_ff33d06fc4dbc03b5bb1b56adbae3bcd)
+        ;
+
+        
+    
+    
+            var circle_a1815f42bfdca98b867572e851e8e1c1 = L.circle(
+                [-7.8667, 111.4667],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_893e82ef52aa4f7bf0b6cdba8b54454e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0d8d8a72c92beaec9462872460f647c2 = $(`<div id="html_0d8d8a72c92beaec9462872460f647c2" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN PONOROGO</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 1</li><li>Hotel: 1</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 0</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_893e82ef52aa4f7bf0b6cdba8b54454e.setContent(html_0d8d8a72c92beaec9462872460f647c2);
+            
+        
+
+        circle_a1815f42bfdca98b867572e851e8e1c1.bindPopup(popup_893e82ef52aa4f7bf0b6cdba8b54454e)
+        ;
+
+        
+    
+    
+            var circle_56011a556a3b3fffd796bbaf35f3e240 = L.circle(
+                [-8.05, 111.7167],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_893c3642e60d2f137fffd367955a9a0f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_afcbf690aacdc01f4fe4be9e104f8790 = $(`<div id="html_afcbf690aacdc01f4fe4be9e104f8790" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN TRENGGALEK</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 0</li><li>Hotel: 1</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 0</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_893c3642e60d2f137fffd367955a9a0f.setContent(html_afcbf690aacdc01f4fe4be9e104f8790);
+            
+        
+
+        circle_56011a556a3b3fffd796bbaf35f3e240.bindPopup(popup_893c3642e60d2f137fffd367955a9a0f)
+        ;
+
+        
+    
+    
+            var circle_2d89c5d96016776b0ed8aa5a62f76c3d = L.circle(
+                [-8.0667, 111.9],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_5ff65604f96effc09ed0306b5f47b9f5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e476057258465335d041b5db15daefe9 = $(`<div id="html_e476057258465335d041b5db15daefe9" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN TULUNGAGUNG</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 1</li><li>Hotel: 2</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 0</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_5ff65604f96effc09ed0306b5f47b9f5.setContent(html_e476057258465335d041b5db15daefe9);
+            
+        
+
+        circle_2d89c5d96016776b0ed8aa5a62f76c3d.bindPopup(popup_5ff65604f96effc09ed0306b5f47b9f5)
+        ;
+
+        
+    
+    
+            var circle_b0855ec111ce413943fa93b2510c9a3e = L.circle(
+                [-8.1333, 112.25],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_049b0d02f2fdc72dc09adb16cb5ff73d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3b225d2da67dcdbc1d128dcba97890ca = $(`<div id="html_3b225d2da67dcdbc1d128dcba97890ca" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN BLITAR</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 0</li><li>Hotel: 0</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 0</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_049b0d02f2fdc72dc09adb16cb5ff73d.setContent(html_3b225d2da67dcdbc1d128dcba97890ca);
+            
+        
+
+        circle_b0855ec111ce413943fa93b2510c9a3e.bindPopup(popup_049b0d02f2fdc72dc09adb16cb5ff73d)
+        ;
+
+        
+    
+    
+            var circle_ad1303d5d9ed3e2bc5c9640f8b583001 = L.circle(
+                [-7.8167, 112.0167],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_2b33e5a07fa2c06b3f355513af656396 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_666821a1e72284a8f260a03b4cc720d5 = $(`<div id="html_666821a1e72284a8f260a03b4cc720d5" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN KEDIRI</b><br><b>Cluster 4</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 3</li><li>Hotel: 2</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 5</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_2b33e5a07fa2c06b3f355513af656396.setContent(html_666821a1e72284a8f260a03b4cc720d5);
+            
+        
+
+        circle_ad1303d5d9ed3e2bc5c9640f8b583001.bindPopup(popup_2b33e5a07fa2c06b3f355513af656396)
+        ;
+
+        
+    
+    
+            var circle_d2df072fef2fbfdac16aa0fb8cc47ee5 = L.circle(
+                [-8.1667, 112.6667],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_e82f553ba505e43344b7767bb52d864d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6bdd03d5ef076c229602a23a9f8de3c2 = $(`<div id="html_6bdd03d5ef076c229602a23a9f8de3c2" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN MALANG</b><br><b>Cluster 4</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 1</li><li>Hospital: 0</li><li>Hotel: 11</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 6</li><li>Publik Sektor: 1</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_e82f553ba505e43344b7767bb52d864d.setContent(html_6bdd03d5ef076c229602a23a9f8de3c2);
+            
+        
+
+        circle_d2df072fef2fbfdac16aa0fb8cc47ee5.bindPopup(popup_e82f553ba505e43344b7767bb52d864d)
+        ;
+
+        
+    
+    
+            var circle_41715a6f5de9febf4540c2f06e5294b9 = L.circle(
+                [-8.1333, 113.2167],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_e9f9783e7cd1dda3b428563dfe1f6d02 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4520f9ec2f4a2473a962bd0154285da0 = $(`<div id="html_4520f9ec2f4a2473a962bd0154285da0" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN LUMAJANG</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 0</li><li>Hotel: 0</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 0</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_e9f9783e7cd1dda3b428563dfe1f6d02.setContent(html_4520f9ec2f4a2473a962bd0154285da0);
+            
+        
+
+        circle_41715a6f5de9febf4540c2f06e5294b9.bindPopup(popup_e9f9783e7cd1dda3b428563dfe1f6d02)
+        ;
+
+        
+    
+    
+            var circle_9e695878601cdce41b2810b8b71a82a2 = L.circle(
+                [-8.1667, 113.7],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_11e08ffc3ce4d65f2d222c20c553b536 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_80907b7a14ec2c9c9d27934fe47e4643 = $(`<div id="html_80907b7a14ec2c9c9d27934fe47e4643" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN JEMBER</b><br><b>Cluster 4</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 1</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 8</li><li>Hotel: 11</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 5</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_11e08ffc3ce4d65f2d222c20c553b536.setContent(html_80907b7a14ec2c9c9d27934fe47e4643);
+            
+        
+
+        circle_9e695878601cdce41b2810b8b71a82a2.bindPopup(popup_11e08ffc3ce4d65f2d222c20c553b536)
+        ;
+
+        
+    
+    
+            var circle_41dadb4fdbf0ebc294fd562ee3008cda = L.circle(
+                [-8.2186, 114.3669],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_0bb2088f7debf5d60f12c7b222435e50 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ff0c32ed13375e142f929d6571522e7e = $(`<div id="html_ff0c32ed13375e142f929d6571522e7e" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN BANYUWANGI</b><br><b>Cluster 4</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 1</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 0</li><li>Hotel: 7</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 19</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 1</li></ul></div>`)[0];
+                popup_0bb2088f7debf5d60f12c7b222435e50.setContent(html_ff0c32ed13375e142f929d6571522e7e);
+            
+        
+
+        circle_41dadb4fdbf0ebc294fd562ee3008cda.bindPopup(popup_0bb2088f7debf5d60f12c7b222435e50)
+        ;
+
+        
+    
+    
+            var circle_026418c3547749edca6866eaa670f1f2 = L.circle(
+                [-7.9167, 113.8167],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_89d7a8b22bd354ac575c961283d514e5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_466ab50219c3c1d0564ee87510c3c88f = $(`<div id="html_466ab50219c3c1d0564ee87510c3c88f" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN BONDOWOSO</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 0</li><li>Hotel: 1</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 0</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_89d7a8b22bd354ac575c961283d514e5.setContent(html_466ab50219c3c1d0564ee87510c3c88f);
+            
+        
+
+        circle_026418c3547749edca6866eaa670f1f2.bindPopup(popup_89d7a8b22bd354ac575c961283d514e5)
+        ;
+
+        
+    
+    
+            var circle_2b2a6ae3d85464e4557f5188b7d038ba = L.circle(
+                [-7.7, 114.0167],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_424f590164ec82e96e010cf9ba15053c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f91f58a1d830c52ba3af365a8a176378 = $(`<div id="html_f91f58a1d830c52ba3af365a8a176378" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN SITUBONDO</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 0</li><li>Hotel: 1</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 0</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_424f590164ec82e96e010cf9ba15053c.setContent(html_f91f58a1d830c52ba3af365a8a176378);
+            
+        
+
+        circle_2b2a6ae3d85464e4557f5188b7d038ba.bindPopup(popup_424f590164ec82e96e010cf9ba15053c)
+        ;
+
+        
+    
+    
+            var circle_d91f5e6ff1c87788ae01248383fcbd7d = L.circle(
+                [-7.75, 113.2167],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_82a0e3353ed17834ba0d78b3e539d838 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4408c5ae54d62bc4b0deb76cf7918bb1 = $(`<div id="html_4408c5ae54d62bc4b0deb76cf7918bb1" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN PROBOLINGGO</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 0</li><li>Hotel: 1</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 0</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_82a0e3353ed17834ba0d78b3e539d838.setContent(html_4408c5ae54d62bc4b0deb76cf7918bb1);
+            
+        
+
+        circle_d91f5e6ff1c87788ae01248383fcbd7d.bindPopup(popup_82a0e3353ed17834ba0d78b3e539d838)
+        ;
+
+        
+    
+    
+            var circle_cea66366ff811c405cd70c681819d644 = L.circle(
+                [-7.65, 112.9],
+                {"bubblingMouseEvents": true, "color": "cyan", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_9e1bae393aabb92cdafe2b0b92700e35 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_57913919bbe5fff38296ad40df7f85ca = $(`<div id="html_57913919bbe5fff38296ad40df7f85ca" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN PASURUAN</b><br><b>Cluster 5</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 1</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 2</li><li>Hospital: 1</li><li>Hotel: 4</li><li>Lembaga Pendidikan: 1</li><li>Mall: 0</li><li>Manufaktur: 105</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_9e1bae393aabb92cdafe2b0b92700e35.setContent(html_57913919bbe5fff38296ad40df7f85ca);
+            
+        
+
+        circle_cea66366ff811c405cd70c681819d644.bindPopup(popup_9e1bae393aabb92cdafe2b0b92700e35)
+        ;
+
+        
+    
+    
+            var circle_af9748d9f8b032570abde9b283f0b7f4 = L.circle(
+                [-7.45, 112.7167],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_96fffb2f030afda7eb185f99abb08763 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4a64f99c72e9c2e972271eac5109314f = $(`<div id="html_4a64f99c72e9c2e972271eac5109314f" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN SIDOARJO</b><br><b>Cluster 2</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 14</li><li>Hospital: 17</li><li>Hotel: 3</li><li>Lembaga Pendidikan: 3</li><li>Mall: 1</li><li>Manufaktur: 52</li><li>Publik Sektor: 9</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_96fffb2f030afda7eb185f99abb08763.setContent(html_4a64f99c72e9c2e972271eac5109314f);
+            
+        
+
+        circle_af9748d9f8b032570abde9b283f0b7f4.bindPopup(popup_96fffb2f030afda7eb185f99abb08763)
+        ;
+
+        
+    
+    
+            var circle_739078ac05e04e75d01704210a7db21b = L.circle(
+                [-7.55, 112.5],
+                {"bubblingMouseEvents": true, "color": "cyan", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_6f94d4adb0e970a8f268fe3aadb0f1b8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_606ec9493a19212fc2a88fb6196a7a95 = $(`<div id="html_606ec9493a19212fc2a88fb6196a7a95" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN MOJOKERTO</b><br><b>Cluster 5</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 1</li><li>Hospital: 8</li><li>Hotel: 3</li><li>Lembaga Pendidikan: 1</li><li>Mall: 0</li><li>Manufaktur: 60</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_6f94d4adb0e970a8f268fe3aadb0f1b8.setContent(html_606ec9493a19212fc2a88fb6196a7a95);
+            
+        
+
+        circle_739078ac05e04e75d01704210a7db21b.bindPopup(popup_6f94d4adb0e970a8f268fe3aadb0f1b8)
+        ;
+
+        
+    
+    
+            var circle_2426ca49d9dc76ea03981a73d968ff04 = L.circle(
+                [-7.55, 112.2333],
+                {"bubblingMouseEvents": true, "color": "cyan", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_c58ca236bd539e5094dd479ac8b83323 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f2cb088de08778987035ee619ae35fe9 = $(`<div id="html_f2cb088de08778987035ee619ae35fe9" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN JOMBANG</b><br><b>Cluster 5</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 1</li><li>Hospital: 7</li><li>Hotel: 4</li><li>Lembaga Pendidikan: 18</li><li>Mall: 0</li><li>Manufaktur: 11</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_c58ca236bd539e5094dd479ac8b83323.setContent(html_f2cb088de08778987035ee619ae35fe9);
+            
+        
+
+        circle_2426ca49d9dc76ea03981a73d968ff04.bindPopup(popup_c58ca236bd539e5094dd479ac8b83323)
+        ;
+
+        
+    
+    
+            var circle_5c6c9c4629601499f1f134f47b4a84b6 = L.circle(
+                [-7.6, 111.9],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_5fd53d30a47b683a36c8b9ad0c5bf2f0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fe75fdf03887167c59bad0af1b284365 = $(`<div id="html_fe75fdf03887167c59bad0af1b284365" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN NGANJUK</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 0</li><li>Hotel: 0</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 0</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_5fd53d30a47b683a36c8b9ad0c5bf2f0.setContent(html_fe75fdf03887167c59bad0af1b284365);
+            
+        
+
+        circle_5c6c9c4629601499f1f134f47b4a84b6.bindPopup(popup_5fd53d30a47b683a36c8b9ad0c5bf2f0)
+        ;
+
+        
+    
+    
+            var circle_8caba0e87a297bc6aa3bedd479fda771 = L.circle(
+                [-7.6167, 111.5167],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_57226dd1a669e93cc9e55a4e10f00838 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a5b220ec95bb4cce29e543d32685c025 = $(`<div id="html_a5b220ec95bb4cce29e543d32685c025" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN MADIUN</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 0</li><li>Hotel: 0</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 0</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_57226dd1a669e93cc9e55a4e10f00838.setContent(html_a5b220ec95bb4cce29e543d32685c025);
+            
+        
+
+        circle_8caba0e87a297bc6aa3bedd479fda771.bindPopup(popup_57226dd1a669e93cc9e55a4e10f00838)
+        ;
+
+        
+    
+    
+            var circle_cac5869ae6a87fa0cb5623cb82d995ba = L.circle(
+                [-7.65, 111.3167],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_c74717615498174a894255ecc3f7bbfc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b5b3ae5ca61b6a4c9d667a39d418bbf7 = $(`<div id="html_b5b3ae5ca61b6a4c9d667a39d418bbf7" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN MAGETAN</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 0</li><li>Hotel: 0</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 0</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_c74717615498174a894255ecc3f7bbfc.setContent(html_b5b3ae5ca61b6a4c9d667a39d418bbf7);
+            
+        
+
+        circle_cac5869ae6a87fa0cb5623cb82d995ba.bindPopup(popup_c74717615498174a894255ecc3f7bbfc)
+        ;
+
+        
+    
+    
+            var circle_15eeaca38340881ae73edab84e3ba701 = L.circle(
+                [-7.4, 111.4333],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_1f45145c2d97de4de614fd1ed2e5e504 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_110c1c24bec43c6bf7bb3a46f4280934 = $(`<div id="html_110c1c24bec43c6bf7bb3a46f4280934" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN NGAWI</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 0</li><li>Hotel: 0</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 0</li><li>Publik Sektor: 1</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_1f45145c2d97de4de614fd1ed2e5e504.setContent(html_110c1c24bec43c6bf7bb3a46f4280934);
+            
+        
+
+        circle_15eeaca38340881ae73edab84e3ba701.bindPopup(popup_1f45145c2d97de4de614fd1ed2e5e504)
+        ;
+
+        
+    
+    
+            var circle_55cd76c013ec6e6f139800255e326aaa = L.circle(
+                [-7.15, 111.8833],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_06a3100c3b9950fa5f2768b6da4691a2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fbb7b7fca980af1bd5280bbdea6072de = $(`<div id="html_fbb7b7fca980af1bd5280bbdea6072de" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN BOJONEGORO</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 3</li><li>Hotel: 0</li><li>Lembaga Pendidikan: 0</li><li>Mall: 1</li><li>Manufaktur: 0</li><li>Publik Sektor: 1</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_06a3100c3b9950fa5f2768b6da4691a2.setContent(html_fbb7b7fca980af1bd5280bbdea6072de);
+            
+        
+
+        circle_55cd76c013ec6e6f139800255e326aaa.bindPopup(popup_06a3100c3b9950fa5f2768b6da4691a2)
+        ;
+
+        
+    
+    
+            var circle_e3bf18fadfb296bacc4e17cb8d982ae8 = L.circle(
+                [-6.9, 112.05],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_6903cdf5f98217641781c83b07c31cf5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c124236a9b3f5d1678f28961ef76a84f = $(`<div id="html_c124236a9b3f5d1678f28961ef76a84f" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN TUBAN</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 1</li><li>Bank: 10</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 9</li><li>Hotel: 16</li><li>Lembaga Pendidikan: 1</li><li>Mall: 2</li><li>Manufaktur: 35</li><li>Publik Sektor: 5</li><li>Retail: 0</li><li>Semen Gresik: 1</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_6903cdf5f98217641781c83b07c31cf5.setContent(html_c124236a9b3f5d1678f28961ef76a84f);
+            
+        
+
+        circle_e3bf18fadfb296bacc4e17cb8d982ae8.bindPopup(popup_6903cdf5f98217641781c83b07c31cf5)
+        ;
+
+        
+    
+    
+            var circle_a2bc64568d16b29ac6942d18a179bc15 = L.circle(
+                [-7.1167, 112.4167],
+                {"bubblingMouseEvents": true, "color": "cyan", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_af79f73c501b935b7a12f300d212a9e4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f123046daf5e44a86eebfec7efc73192 = $(`<div id="html_f123046daf5e44a86eebfec7efc73192" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN LAMONGAN</b><br><b>Cluster 5</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 1</li><li>Hospital: 12</li><li>Hotel: 1</li><li>Lembaga Pendidikan: 2</li><li>Mall: 0</li><li>Manufaktur: 12</li><li>Publik Sektor: 26</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_af79f73c501b935b7a12f300d212a9e4.setContent(html_f123046daf5e44a86eebfec7efc73192);
+            
+        
+
+        circle_a2bc64568d16b29ac6942d18a179bc15.bindPopup(popup_af79f73c501b935b7a12f300d212a9e4)
+        ;
+
+        
+    
+    
+            var circle_513d641b03250151c19be767815f3ca0 = L.circle(
+                [-7.1565, 112.6557],
+                {"bubblingMouseEvents": true, "color": "cyan", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_dd8da403c7509c53e32c9d2c157673d1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_518e9b10e27b9f05fbc72a5cb9d861d5 = $(`<div id="html_518e9b10e27b9f05fbc72a5cb9d861d5" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN GRESIK</b><br><b>Cluster 5</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 4</li><li>Bank: 3</li><li>Estate Properti dan Apartment: 6</li><li>Hospital: 36</li><li>Hotel: 7</li><li>Lembaga Pendidikan: 45</li><li>Mall: 0</li><li>Manufaktur: 175</li><li>Publik Sektor: 51</li><li>Retail: 1</li><li>Semen Gresik: 11</li><li>Semen Indonesia: 10</li></ul></div>`)[0];
+                popup_dd8da403c7509c53e32c9d2c157673d1.setContent(html_518e9b10e27b9f05fbc72a5cb9d861d5);
+            
+        
+
+        circle_513d641b03250151c19be767815f3ca0.bindPopup(popup_dd8da403c7509c53e32c9d2c157673d1)
+        ;
+
+        
+    
+    
+            var circle_e4dc96aaa498711981eb816104a9a427 = L.circle(
+                [-7.05, 112.9333],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_89332ed5c4e6998f2e4f70a076cc0473 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a46abb8c205750fd97857b544a406d44 = $(`<div id="html_a46abb8c205750fd97857b544a406d44" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN BANGKALAN</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 0</li><li>Hotel: 0</li><li>Lembaga Pendidikan: 6</li><li>Mall: 0</li><li>Manufaktur: 1</li><li>Publik Sektor: 1</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_89332ed5c4e6998f2e4f70a076cc0473.setContent(html_a46abb8c205750fd97857b544a406d44);
+            
+        
+
+        circle_e4dc96aaa498711981eb816104a9a427.bindPopup(popup_89332ed5c4e6998f2e4f70a076cc0473)
+        ;
+
+        
+    
+    
+            var circle_04a6a1dbdbcb359c47c7477ddc5c0f83 = L.circle(
+                [-7.05, 113.25],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_d9489d6016721d198dcb6625c0158d04 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_53c897af49f5600ce80003003a68433c = $(`<div id="html_53c897af49f5600ce80003003a68433c" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN SAMPANG</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 0</li><li>Hotel: 0</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 0</li><li>Publik Sektor: 1</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_d9489d6016721d198dcb6625c0158d04.setContent(html_53c897af49f5600ce80003003a68433c);
+            
+        
+
+        circle_04a6a1dbdbcb359c47c7477ddc5c0f83.bindPopup(popup_d9489d6016721d198dcb6625c0158d04)
+        ;
+
+        
+    
+    
+            var circle_a5a38cb23d00daffc7401ed3f789e27b = L.circle(
+                [-7.1667, 113.4667],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_0d024f7e92dbb91922b48afbcd03eafc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_566a20a2fdb7a1cf2dfd93178a7b2f01 = $(`<div id="html_566a20a2fdb7a1cf2dfd93178a7b2f01" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN PAMEKASAN</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 0</li><li>Hotel: 1</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 0</li><li>Publik Sektor: 1</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_0d024f7e92dbb91922b48afbcd03eafc.setContent(html_566a20a2fdb7a1cf2dfd93178a7b2f01);
+            
+        
+
+        circle_a5a38cb23d00daffc7401ed3f789e27b.bindPopup(popup_0d024f7e92dbb91922b48afbcd03eafc)
+        ;
+
+        
+    
+    
+            var circle_b6decccd2b39ceeeb5f8681b6ed62600 = L.circle(
+                [-7.0167, 113.8667],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_730a85356dfe15fd27243e7745812e3c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a7fe0149e653e75bf37f4ee462038dbe = $(`<div id="html_a7fe0149e653e75bf37f4ee462038dbe" style="width: 100.0%; height: 100.0%;"><b>KABUPATEN SUMENEP</b><br><b>Cluster 1</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 0</li><li>Hotel: 0</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 0</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_730a85356dfe15fd27243e7745812e3c.setContent(html_a7fe0149e653e75bf37f4ee462038dbe);
+            
+        
+
+        circle_b6decccd2b39ceeeb5f8681b6ed62600.bindPopup(popup_730a85356dfe15fd27243e7745812e3c)
+        ;
+
+        
+    
+    
+            var circle_bdb913b4b55d6e2705035380ddacb3e6 = L.circle(
+                [-7.8167, 112.0167],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_1f26d950d250fe92d3b949fd35b34ba9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_15b179465d08a50ce131e889755b828c = $(`<div id="html_15b179465d08a50ce131e889755b828c" style="width: 100.0%; height: 100.0%;"><b>KOTA KEDIRI</b><br><b>Cluster 3</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 1</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 5</li><li>Hotel: 8</li><li>Lembaga Pendidikan: 0</li><li>Mall: 3</li><li>Manufaktur: 6</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_1f26d950d250fe92d3b949fd35b34ba9.setContent(html_15b179465d08a50ce131e889755b828c);
+            
+        
+
+        circle_bdb913b4b55d6e2705035380ddacb3e6.bindPopup(popup_1f26d950d250fe92d3b949fd35b34ba9)
+        ;
+
+        
+    
+    
+            var circle_0071e0af5f5bbcf33e2500825a713f72 = L.circle(
+                [-8.1, 112.15],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_5cab1df44184dce827890f5553df31de = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d759bc62f4495e1ea5300e901a8610c0 = $(`<div id="html_d759bc62f4495e1ea5300e901a8610c0" style="width: 100.0%; height: 100.0%;"><b>KOTA BLITAR</b><br><b>Cluster 3</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 1</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 2</li><li>Hotel: 3</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 0</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_5cab1df44184dce827890f5553df31de.setContent(html_d759bc62f4495e1ea5300e901a8610c0);
+            
+        
+
+        circle_0071e0af5f5bbcf33e2500825a713f72.bindPopup(popup_5cab1df44184dce827890f5553df31de)
+        ;
+
+        
+    
+    
+            var circle_07bcada7829096afa2e11612133a41e1 = L.circle(
+                [-7.9833, 112.6333],
+                {"bubblingMouseEvents": true, "color": "cyan", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_08e061bb881c0ecd5a147a98c1605b6c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1a0616ed8fcc730def79a0758a02d939 = $(`<div id="html_1a0616ed8fcc730def79a0758a02d939" style="width: 100.0%; height: 100.0%;"><b>KOTA MALANG</b><br><b>Cluster 5</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 1</li><li>Estate Properti dan Apartment: 3</li><li>Hospital: 13</li><li>Hotel: 25</li><li>Lembaga Pendidikan: 5</li><li>Mall: 0</li><li>Manufaktur: 6</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_08e061bb881c0ecd5a147a98c1605b6c.setContent(html_1a0616ed8fcc730def79a0758a02d939);
+            
+        
+
+        circle_07bcada7829096afa2e11612133a41e1.bindPopup(popup_08e061bb881c0ecd5a147a98c1605b6c)
+        ;
+
+        
+    
+    
+            var circle_a0b16e9c3530dd8902d018119ef8e2ba = L.circle(
+                [-7.75, 113.2167],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_3c72d1627ef4ba468fbc8d2be284306d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d4afec36a3776d20d6693a0cd8e5d501 = $(`<div id="html_d4afec36a3776d20d6693a0cd8e5d501" style="width: 100.0%; height: 100.0%;"><b>KOTA PROBOLINGGO</b><br><b>Cluster 3</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 1</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 0</li><li>Hotel: 1</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 1</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_3c72d1627ef4ba468fbc8d2be284306d.setContent(html_d4afec36a3776d20d6693a0cd8e5d501);
+            
+        
+
+        circle_a0b16e9c3530dd8902d018119ef8e2ba.bindPopup(popup_3c72d1627ef4ba468fbc8d2be284306d)
+        ;
+
+        
+    
+    
+            var circle_881b32791cea05dd6c8ae0b2ddfee901 = L.circle(
+                [-7.65, 112.9],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_4155b231b11722ed90aefaf20b73e16e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_708460d48f77695ff140a5486adf4668 = $(`<div id="html_708460d48f77695ff140a5486adf4668" style="width: 100.0%; height: 100.0%;"><b>KOTA PASURUAN</b><br><b>Cluster 3</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 1</li><li>Estate Properti dan Apartment: 1</li><li>Hospital: 2</li><li>Hotel: 6</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 9</li><li>Publik Sektor: 1</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_4155b231b11722ed90aefaf20b73e16e.setContent(html_708460d48f77695ff140a5486adf4668);
+            
+        
+
+        circle_881b32791cea05dd6c8ae0b2ddfee901.bindPopup(popup_4155b231b11722ed90aefaf20b73e16e)
+        ;
+
+        
+    
+    
+            var circle_1cdae58015c308fa2c4e2ab263a12799 = L.circle(
+                [-7.4667, 112.4333],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_b9799aea609ca1c6333668a0997a211f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_91b2e6bab21e457487e7a4693362aa42 = $(`<div id="html_91b2e6bab21e457487e7a4693362aa42" style="width: 100.0%; height: 100.0%;"><b>KOTA MOJOKERTO</b><br><b>Cluster 3</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 1</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 8</li><li>Hotel: 1</li><li>Lembaga Pendidikan: 1</li><li>Mall: 0</li><li>Manufaktur: 1</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_b9799aea609ca1c6333668a0997a211f.setContent(html_91b2e6bab21e457487e7a4693362aa42);
+            
+        
+
+        circle_1cdae58015c308fa2c4e2ab263a12799.bindPopup(popup_b9799aea609ca1c6333668a0997a211f)
+        ;
+
+        
+    
+    
+            var circle_de9fcc7ea07f1631ca1abf6c8ad54cb4 = L.circle(
+                [-7.6333, 111.5333],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_757589a3baea4239caf7ed3660c845e0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b6582dd3aa19cccf5f62a0f69b7924ca = $(`<div id="html_b6582dd3aa19cccf5f62a0f69b7924ca" style="width: 100.0%; height: 100.0%;"><b>KOTA MADIUN</b><br><b>Cluster 3</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 1</li><li>Estate Properti dan Apartment: 0</li><li>Hospital: 1</li><li>Hotel: 2</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 2</li><li>Publik Sektor: 1</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_757589a3baea4239caf7ed3660c845e0.setContent(html_b6582dd3aa19cccf5f62a0f69b7924ca);
+            
+        
+
+        circle_de9fcc7ea07f1631ca1abf6c8ad54cb4.bindPopup(popup_757589a3baea4239caf7ed3660c845e0)
+        ;
+
+        
+    
+    
+            var circle_46f0fa7f5c21b148d5bbe33515810a50 = L.circle(
+                [-7.25, 112.75],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_1501d9c9b1541f0559838c492215332d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_042fcdfb02e37ac8f2cea05c3c287d34 = $(`<div id="html_042fcdfb02e37ac8f2cea05c3c287d34" style="width: 100.0%; height: 100.0%;"><b>KOTA SURABAYA</b><br><b>Cluster 2</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 5</li><li>Bank: 11</li><li>Estate Properti dan Apartment: 52</li><li>Hospital: 116</li><li>Hotel: 33</li><li>Lembaga Pendidikan: 149</li><li>Mall: 1</li><li>Manufaktur: 87</li><li>Publik Sektor: 43</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_1501d9c9b1541f0559838c492215332d.setContent(html_042fcdfb02e37ac8f2cea05c3c287d34);
+            
+        
+
+        circle_46f0fa7f5c21b148d5bbe33515810a50.bindPopup(popup_1501d9c9b1541f0559838c492215332d)
+        ;
+
+        
+    
+    
+            var circle_289dbebf07a7205d31ce53ba74d4de0d = L.circle(
+                [-7.8833, 112.5333],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.3, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5000, "stroke": true, "weight": 3}
+            ).addTo(map_07f5b759319d861c58964ab944701867);
+        
+    
+        var popup_b36d45988b2ffe88260aadce99f523cc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c7778592c79c9782181aafb4cb32d7ff = $(`<div id="html_c7778592c79c9782181aafb4cb32d7ff" style="width: 100.0%; height: 100.0%;"><b>KOTA BATU</b><br><b>Cluster 3</b><br><br><b>Rincian Segmen:</b><ul><li>Anak Usaha Semen: 0</li><li>Bank: 0</li><li>Estate Properti dan Apartment: 2</li><li>Hospital: 2</li><li>Hotel: 9</li><li>Lembaga Pendidikan: 0</li><li>Mall: 0</li><li>Manufaktur: 0</li><li>Publik Sektor: 0</li><li>Retail: 0</li><li>Semen Gresik: 0</li><li>Semen Indonesia: 0</li></ul></div>`)[0];
+                popup_b36d45988b2ffe88260aadce99f523cc.setContent(html_c7778592c79c9782181aafb4cb32d7ff);
+            
+        
+
+        circle_289dbebf07a7205d31ce53ba74d4de0d.bindPopup(popup_b36d45988b2ffe88260aadce99f523cc)
+        ;
+
+        
+    
+    
+            tile_layer_02a69c5f0007cb96501cc4cccd6e6f51.addTo(map_07f5b759319d861c58964ab944701867);
+        
+</script>
+</html>
